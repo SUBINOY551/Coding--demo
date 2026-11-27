@@ -1,0 +1,11 @@
+name = "lean4Portfolio"
+version = "0.1.0"
+defaultTargets = ["Lean4Portfolio"]
+
+[[lean_lib]]
+name = "Lean4Portfolio"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.19.0"

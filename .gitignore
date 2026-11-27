@@ -1,0 +1,12 @@
+# Lean / Lake generated files
+**/.lake/
+**/*.olean
+**/*.ilean
+**/*.trace
+**/*.c
+**/*.c.hash
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
